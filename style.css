@@ -159,7 +159,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .hero-screen{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#020817}
 .stage{position:relative;width:min(100%,calc(100svh * 1672 / 941));aspect-ratio:1672/941;overflow:hidden}
-.stage>img{width:100%;height:100%;display:block}
+.stage img{width:100%;height:100%;display:block;object-fit:cover;visibility:visible;opacity:1;}
 .hot{position:absolute;z-index:3;border:0;background:none;border-radius:40px;cursor:pointer}
 .hot:hover,.hot:focus-visible{box-shadow:0 0 18px #22d3ff,inset 0 0 12px #22d3ff66;outline:none}
 .tile{position:absolute;background-image:url("./assets/hero-screen.webp);border-radius:14%;animation:pop 4s ease-in-out infinite}
