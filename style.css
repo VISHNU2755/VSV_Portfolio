@@ -162,7 +162,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 .stage>img{width:100%;height:100%;display:block}
 .hot{position:absolute;z-index:3;border:0;background:none;border-radius:40px;cursor:pointer}
 .hot:hover,.hot:focus-visible{box-shadow:0 0 18px #22d3ff,inset 0 0 12px #22d3ff66;outline:none}
-.tile{position:absolute;background-image:url(assets/hero-screen.webp);border-radius:14%;animation:pop 4s ease-in-out infinite}
+.tile{position:absolute;background-image:url("./assets/hero-screen.webp);border-radius:14%;animation:pop 4s ease-in-out infinite}
 @keyframes pop{0%,30%,100%{transform:none;box-shadow:0 0 0 #22d3ff00}15%{transform:scale(1.18) rotate(4deg);box-shadow:0 0 24px #22d3ff}}
 .floor{position:absolute;left:43%;top:88%;width:41%;height:11%;border:2px solid #38bdf8;border-radius:50%;opacity:0;pointer-events:none;animation:floor 3s ease-out infinite}
 @keyframes floor{from{transform:scale(.35);opacity:.9}to{transform:scale(1.15);opacity:0}}
